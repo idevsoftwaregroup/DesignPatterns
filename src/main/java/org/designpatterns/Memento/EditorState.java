@@ -1,4 +1,4 @@
-package org.designpatterns.memento;
+package org.designpatterns.Memento;
 
 public class EditorState {
 

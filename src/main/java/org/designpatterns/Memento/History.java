@@ -1,4 +1,4 @@
-package org.designpatterns.memento;
+package org.designpatterns.Memento;
 
 import java.util.ArrayList;
 import java.util.List;
